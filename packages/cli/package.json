@@ -1,0 +1,25 @@
+{
+  "name": "seo-health",
+  "version": "0.0.0",
+  "description": "Local-first SEO audit: crawl a site, run the full check catalog, get a health score.",
+  "license": "MIT",
+  "author": "Danilo Vilhena",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@seo-health/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.14",
+    "typescript": "^7.0.2"
+  }
+}
